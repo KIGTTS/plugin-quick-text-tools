@@ -9,7 +9,7 @@ import java.util.UUID
 
 /** Optional SDK example, installed separately from the host. */
 class QuickTextToolsPlugin : KigPlugin {
-    override val descriptor = PluginDescriptor("tools.quick-text-example", "快捷文本工具示例", "创建计算器页面卡片并演示导入导出", version = "0.8.3")
+    override val descriptor = PluginDescriptor("tools.quick-text-example", "快捷文本工具示例", "创建计算器页面卡片并演示导入导出", version = "1.0.0")
     override val localization = PluginLocalization("zh-CN", listOf("zh-CN", "zh-CN-x-casual", "en", "ko", "ja"))
     private val widgetKey = "${descriptor.id}/widget"
     private lateinit var environment: PluginEnvironment
